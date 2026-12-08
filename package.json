@@ -1,16 +1,14 @@
 {
-  "name": "nodejs",
+  "name": "arsenic",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Web proxy site with games and chatroom",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
   "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "@types/node": "^18.0.6",
-    "node-fetch": "^3.2.6"
-  }
+  "license": "AGPL-3.0",
+  "dependencies": {}
 }

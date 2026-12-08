@@ -4,6 +4,22 @@
 
 💻 Recaptcha, Discord with actual login credentials (no QR code required), websocket sites, and sites with cookies all work seamlessly with Arsenic. However, some sites like YouTube's UI that depend on window.location and are minified may not work. You can still watch videos on YouTube by using the format https://proxysite.com/main/https://www.youtube.com/watch?v=vidid.
 
+## Running the app
+
+The website (home page, games, chatroom, and unblocker page) runs as a simple Node.js server:
+
+1. Install dependencies:
+```
+npm install
+```
+2. Start the server:
+```
+npm start
+```
+3. Open http://localhost:3000 in your browser.
+
+The full web unblocker (the nginx-based engine that proxies external websites) requires a server with Docker and nginx, and cannot run in this environment. The unblocker page and its interface still work; browsing external sites through it needs the Docker/nginx deployment described below. The legacy Docker setup is kept for that purpose.
+
 ## Deployment 🚀
 Effortlessly Deploy Arsenic on Heroku or Replit with Just a Few Clicks 🚀
 
